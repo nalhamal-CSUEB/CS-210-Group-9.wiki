@@ -22,12 +22,24 @@ This also allows users to collect an archive of all their documents in one place
 
 ## B.3. Purpose, Values, and Mission
 
-Purpose:
+**Purpose:**
 
 1. To improve user's financial health by making information easily accessible
 2. To allow users to make the most informed financial decisions.
 3. To allow users to avoid financial penalties due to a confusing financial and credit system that isn't forgiving of users.
 
+**Values:**
 
+> **Privacy**
+> Customer data will be secured with 256-bit SSl encryption. It is the most secure encryption technique to date. We are in the business of helping you reach your goals, not selling data.
+
+> **Streamline operation/Easy to use**
+> We are always looking to improve seamless integration so that all your bills are in one place. We strive for a clean cut user platform that is also simple to navigate.
+
+> **Make bills easier/Less stress**
+> Link your bills, credit cards, and banks in one app to know what bills are coming up and pay them from the same place. Set up auto-payments to stay ahead of due dates.
+
+> **Innovation through diversity**
+> * Our team is made of all walks of life that bring unique perspectives to achieving our goals. We believe that inclusivity ushers new ideas to the forefront of innovation.
 
 ## C. 

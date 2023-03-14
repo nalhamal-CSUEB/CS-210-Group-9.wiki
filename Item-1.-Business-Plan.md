@@ -6,12 +6,28 @@ myBill is a company that collects users account statements from different vendor
 
 This also allows users to collect an archive of all their documents in one place, either in the cloud, or their own storage devices.
 
-## B. Goals
+## B.1. Goals
 
 1. To develop a viable system within 1 year
 2. To secure transactions for users
 3. To be profitable in 2 years
 4. To develop a hub where all users bills are shown and can be paid
 5. To develop a hub where users have access to financial services through third parties
+
+## B.2. Source of Idea
+
+1. Overdraft fees from banks
+2. Late payments due to lost billing statements in the mail
+3. Late payments due to having multiple accounts and not remembering which is due.
+
+## B.3. Purpose, Values, and Mission
+
+Purpose:
+
+1. To improve user's financial health by making information easily accessible
+2. To allow users to make the most informed financial decisions.
+3. To allow users to avoid financial penalties due to a confusing financial and credit system that isn't forgiving of users.
+
+
 
 ## C. 

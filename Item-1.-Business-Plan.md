@@ -43,3 +43,9 @@ This also allows users to collect an archive of all their documents in one place
 > * Our team is made of all walks of life that bring unique perspectives to achieving our goals. We believe that inclusivity ushers new ideas to the forefront of innovation.
 
 ## C. 
+
+## D. Biographies
+
+
+
+

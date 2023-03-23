@@ -13,3 +13,9 @@ Innovation through diversity
 Our team is made of all walks of life that bring unique perspectives to achieving our goals. We believe that inclusivity ushers new ideas to the forefront of innovation.
 
 ## B. Motivation
+
+To create the best value for our customers, and embrace all their differences. To include all our stakeholders in the future growth of our company. To have an empowering work culture that supports mutual growth and inclusivity.
+
+## C. Summary
+
+Helping people who struggle with bill statements.

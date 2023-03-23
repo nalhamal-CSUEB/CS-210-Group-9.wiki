@@ -42,7 +42,26 @@ This also allows users to collect an archive of all their documents in one place
 > **Innovation through diversity**
 > * Our team is made of all walks of life that bring unique perspectives to achieving our goals. We believe that inclusivity ushers new ideas to the forefront of innovation.
 
-## C. [Bio - Nabil](https://drive.google.com/file/d/1p9JaHldkoOfkIXlmfH5cMv3ugAsx5VBT/view?usp=sharing)
+## C. Biographies
+
+Nabil Alhamal
+
+![Bio-Nabil-small](https://user-images.githubusercontent.com/111804513/227281881-1e99d3db-12bd-40eb-890f-f32404e98c10.jpg)
+
+
+
+Farhan Abdi
+
+![Bio-Farhan](https://user-images.githubusercontent.com/111804513/227280220-5b0a2301-e2c4-41b9-95c5-17af7d642639.jpg)
+
+Quang Nguyen
+
+![Bio-Quang](https://user-images.githubusercontent.com/111804513/227280360-7a419e39-3d33-4e07-a6f9-8870e54d317c.jpg)
+
+Richard Tenorio
+
+![Bio-Richard](https://user-images.githubusercontent.com/111804513/227280436-b3855013-c12a-41e7-a240-3ebd64e55c78.jpg)
+
 
 ## D. Biographies
 

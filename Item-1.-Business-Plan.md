@@ -42,7 +42,7 @@ This also allows users to collect an archive of all their documents in one place
 > **Innovation through diversity**
 > * Our team is made of all walks of life that bring unique perspectives to achieving our goals. We believe that inclusivity ushers new ideas to the forefront of innovation.
 
-## C. [[Bio - Nabil](https://drive.google.com/file/d/1p9JaHldkoOfkIXlmfH5cMv3ugAsx5VBT/view?usp=sharing)]
+## C. [Bio - Nabil](https://drive.google.com/file/d/1p9JaHldkoOfkIXlmfH5cMv3ugAsx5VBT/view?usp=sharing)
 
 ## D. Biographies
 

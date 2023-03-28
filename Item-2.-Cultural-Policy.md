@@ -25,4 +25,5 @@ We want to empower our customers to take control of their financial lives in the
 
 ## C. Summary
 
+We empower our customers by simplifying the complexities of financial life in one easy to use interface, while maintaining the highest standards of privacy protection. 
 Helping people who struggle with bill statements.

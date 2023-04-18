@@ -42,7 +42,9 @@ This also allows users to collect an archive of all their documents in one place
 > **Innovation through diversity**
 > * Our team is made of all walks of life that bring unique perspectives to achieving our goals. We believe that inclusivity ushers new ideas to the forefront of innovation.
 
-## C. Biographies
+## C. External Opportunities
+
+## D. Biographies
 
 Nabil Alhamal
 
@@ -63,7 +65,9 @@ Richard Tenorio
 ![Bio-Richard](https://user-images.githubusercontent.com/111804513/227280436-b3855013-c12a-41e7-a240-3ebd64e55c78.jpg)
 
 
-## D. Biographies
+## E. Strategy
+
+## F. Slogan
 
 
 

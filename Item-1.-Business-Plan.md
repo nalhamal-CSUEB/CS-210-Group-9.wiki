@@ -71,9 +71,37 @@ Richard Tenorio
 
 ## E. Strategy
 
-key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer. You must have a minimum of 3 OKRs
-how to measure success metrics/measurables on EACH of your OKRs for your company.[ Read here about OKRs and Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html) -- note Later in Item 4 you will describe experiements you will create to measure the success of your OKRs
-how to differentiate from other companies in the field?
+### 1. Develop beta version of myBill
+####      Projects:
+         i.   Complete design and prototype of app’s main features
+                * Complete in 3 months
+         ii.  Solve the problem of connecting clients accounts with our
+              service for each account
+                * Identify 50 accounts that clients could have and attempt 
+                  to connect to them
+         iii. Test beta with 100 users
+                * Collect and analyze user feedback to identify improvements 
+                  and find bugs over 2 months of billing cycles
+                * Hire/onboard developers to solve problems and make 
+                  improvements
+                * Implement at least 3 major improvements based on user 
+                  feedback within 6 months
+### 2. Create partnership proposal for companies providing accounts to our clients
+####      Projects:
+         i.   Identify and communicate with companies that hold the accounts 
+              our clients have
+Prepare detailed investment presentation and financial projections to pitch to at least 30 potential investors/companies
+Make agreements with at least 50 accounts by end of the quarter
+Find alternative methods of access if companies do not agree
+
+
+Increase Customer/Client Base
+Projects:
+Gain brand recognition through Marketing.
+Gain 250% more users by year 5 of launch
+Gain 50,000 new user traffic  on our platform by year 3
+Attend at least 5 startup or tech events to network with potential investors/companies
+
 
 ## F. Slogan
 

@@ -5,6 +5,9 @@ He is an American businessman most known for his work with Apple Incas managing 
 
 
 Jonathan Auerbach
+![OIP](https://user-images.githubusercontent.com/70350141/235200444-3f8f977c-4822-4213-adff-15cae79fd039.jpg)
+
+
 Executive Vice President, Chief Strategy, Growth, and Data Officer of PayPal. Jonathan serves as the global strategy, partnerships, acquisitions, advanced analytics and data science, growth marketing, and corporate affairs team leader at PayPal.
 
 Andrew Kortina

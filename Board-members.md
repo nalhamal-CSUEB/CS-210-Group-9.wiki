@@ -1,6 +1,7 @@
 Fred D Anderson
 
 He is an American businessman most known for his work with Apple Incas managing director and co-founder of Elevation, and for his time there. He is also director of @Yelp.
+![](https://ebay.q4cdn.com/610426115/files/images/board/anderson2.jpg)
 
 Jonathan Auerbach
 

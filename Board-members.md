@@ -1,7 +1,8 @@
 Fred D Anderson
+![anderson2](https://user-images.githubusercontent.com/70350141/235199965-5a6fce58-0a09-4037-bd2c-40152fc7147a.jpg)
 
 He is an American businessman most known for his work with Apple Incas managing director and co-founder of Elevation, and for his time there. He is also director of @Yelp.
-![anderson2](https://user-images.githubusercontent.com/70350141/235199965-5a6fce58-0a09-4037-bd2c-40152fc7147a.jpg)
+
 
 Jonathan Auerbach
 Executive Vice President, Chief Strategy, Growth, and Data Officer of PayPal. Jonathan serves as the global strategy, partnerships, acquisitions, advanced analytics and data science, growth marketing, and corporate affairs team leader at PayPal.

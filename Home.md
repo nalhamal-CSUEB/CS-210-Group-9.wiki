@@ -1,3 +1,3 @@
-Welcome to the CS-210-Group-9 wiki for **myBill**! 
+Welcome to the CS-210-Group-9 wiki for **myBill**!   
 **Members:** Farhan Abdi, Nabil Alhamal, Quang Nguyen, Richard Tenorio
 

@@ -1,11 +1,16 @@
 ## A. Core  
 
-1. Good and fair mode of governance based on science, logic and reasoning, and due process.  
-2. Safety and respect for persons and property.  
-3. Help make society a better place.  
-4. Scientific progress towards truth without bias.  
-5. Accountability for actions and decisions.  
-6. Help society understand concept of technologies.  
+1. Good and fair mode of governance based on science, logic and reasoning, and due process: We will uphold the values of good and fair governance based on science, logic and reasoning, and due process. We will act with honesty, transparency, and professionalism, and will not allow personal interests or biases to influence our decisions.
+
+2. Safety and respect for persons and property: We will respect the safety and rights of all persons and their property. We will not engage in any form of discrimination or harassment and will promote equality and fairness in all aspects of our work.
+
+3. Help make society a better place:  We will strive to make society a better place by contributing to its well-being and development. We will actively seek out opportunities to volunteer, donate, and advocate for social justice, and will encourage others to do the same.
+
+4. Scientific progress towards truth without bias:  We will pursue scientific progress towards truth without bias, and will ensure that our work is rigorous, objective, and of the highest quality. We will actively seek out opportunities to improve our knowledge and skills and will share our expertise with others.
+
+5. Accountability for actions and decisions: We will take responsibility for our actions and decisions and will be transparent and open to scrutiny. We will participate in processes that ensure oversight and review and will take steps to address any mistakes or shortcomings in our work.
+
+6. Help society understand concept of technologies: We will help society understand the concept of technologies by providing clear and accessible information about their benefits and risks. We will encourage critical thinking and reflection about their impact on society and the environment, and will promote responsible and informed use of technology.
 
 ## B. Board 
 

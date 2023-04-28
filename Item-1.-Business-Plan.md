@@ -44,52 +44,52 @@ This also allows users to collect an archive of all their documents in one place
 
 ## C. External Opportunities
 
-**I.   Funding:**
->        1. Government Funds for improving Consumer Financial health to help comply with Consumer > 
->           Protection laws like Federal Credit Reporting Act
->        2. VCs and angel investors:
->             * https://www.wikihow.life/Find-a-Venture-Capitalist
->             * http://www.nvca.org,
->             * http://www.angelcapitalassociation.org
->             * https://www.startups.com/library/expert-advice/find-venture-capital
-**II.  Co-development**
->        1. Financial Adjacent Institutions
->             * Credit unions
->             * Utility companies
->             * Higher education institutions
->        2. Angel investors:
->             * Kevin Rose
->             * Timm Ferriss
->             * Peter Thiel
+**I. Funding:**
+
+1. Government Funds for improving Consumer Financial health to help comply with Consumer Protection laws like Federal Credit Reporting Act
+2. VCs and angel investors:
+>     https://www.wikihow.life/Find-a-Venture-Capitalist
+>     http://www.nvca.org
+>     http://www.angelcapitalassociation.org
+>     https://www.startups.com/library/expert-advice/find-venture-capital
+
+**II. Co-development**
+
+1. Financial Adjacent Institutions
+   * Credit unions
+   * Utility companies
+   * Higher education institutions
+2. Angel investors:
+   * Kevin Rose
+   * Timm Ferriss
+   * Peter Thiel
+
 **III. Co-marketing**
->        1. Green Campaign - less paper bills and statements
->        2. Mobile application - with cell carriers and sellers
-**IV.  Conferences:**
->        1. Startup Grind Global Conference - https://startupgrind.tech/conference/ 
->        2. TestCrunch Disrupt - https://techcrunch.com/events/tc-disrupt-2023/ 
->        3. Collision - https://collisionconf.com/startups
-**V.   Promotion:**
->        1. Free trial + rewards
->             * First 50 users receive Amazon gift card valued at $100
->        2. Loyalty rewards program
->             * Long time users will have more opportunities to exclusive application contents, share 
->               their experience to improve and advertise our upcoming projects
->        3. Email campaign
->             * Send targeted email campaigns to customers with personalized promotions and exclusive 
->               deals
->        4. Refer-a-friend program
->             * Encourage existing customers to refer their friends and family by offering a reward or 
->               incentive for each successful referral
+
+1. Green Campaign - less paper bills and statements
+2. Mobile application - with cell carriers and sellers
+**IV. Conferences:**
+
+1. Startup Grind Global Conference - https://startupgrind.tech/conference/ 
+2. TestCrunch Disrupt - https://techcrunch.com/events/tc-disrupt-2023/ 
+3. Collision - https://collisionconf.com/startups
+
+**V. Promotion:**
+1. Free trial + rewards
+   * First 50 users receive Amazon gift card valued at $100
+2. Loyalty rewards program
+   * Long time users will have more opportunities to exclusive application contents, share their experience to improve and 
+     advertise our upcoming projects
+3. Email campaign
+   * Send targeted email campaigns to customers with personalized promotions and exclusive 
+     deals
+4. Refer-a-friend program
+   * Encourage existing customers to refer their friends and family by offering a reward or 
+     incentive for each successful referral
 >             [https://www.amazon.com/gp/help/customer/display.html?nodeId=202029360](https://www.amazon.com/gp/help/customer/display.html?nodeId=202029360 "‌")
 >             [https://www.spotify.com/us/premium/](https://www.spotify.com/us/premium/ "‌")
 >             [https://www.starbucks.com/rewards/](https://www.starbucks.com/rewards/ "‌")
 >             [https://www.apple.com/shop/browse/financing-rewards/rewards-program](https://www.apple.com/shop/browse/financing-rewards/rewards-program "‌")
-
-
-
-* Startup and tech events (Identify at least 6 events)
-* Funding opportunities (Research and find VCs, tech startup investors, at least 3)
-* Co-marketing opportunities (Calendar apps to integrate with [Google, Apple, Samsung])
 
 ## D. Biographies
 
@@ -115,34 +115,36 @@ Richard Tenorio
 ## E. Strategy
 
 ### 1. Develop beta version of myBill
-####      **Projects:**
->         i.   Complete design and prototype of app’s main features
->                * Complete in 3 months
->         ii.  Solve the problem of connecting clients accounts with our
->              service for each account
->                * Identify 50 accounts that clients could have and attempt 
->                  to connect to them
->         iii. Test beta with 100 users
->                * Collect and analyze user feedback to identify improvements 
->                  and find bugs over 2 months of billing cycles
->                * Hire/onboard developers to solve problems and make 
->                  improvements
->                * Implement at least 3 major improvements based on user 
->                  feedback within 6 months
+**Projects:**
+
+I.   Complete design and prototype of app’s main features  
+         * Complete in 3 months  
+
+II.  Solve the problem of connecting clients accounts with our service for each account  
+         * Identify 50 accounts that clients could have and attempt to connect to them  
+
+III. Test beta with 100 users  
+         * Collect and analyze user feedback to identify improvements and find bugs over 2 months of billing cycles  
+         * Hire/onboard developers to solve problems and make improvements  
+         * Implement at least 3 major improvements based on user feedback within 6 months  
+
 ### 2. Create partnership proposal for companies providing accounts to our clients
-####      **Projects:**
->         i.   Identify and communicate with companies that hold the accounts 
->              our clients have
->                * Prepare detailed investment presentation and financial projections to pitch to at 
->                  least 30 potential investors/companies
->                * Make agreements with at least 50 accounts by end of the quarter
->         ii.  Find alternative methods of access if companies do not agree
+**Projects:**
+
+I.   Identify and communicate with companies that hold the accounts our clients have  
+         * Prepare detailed investment presentation and financial projections to pitch to at least 30 potential 
+           investors/companies  
+         * Make agreements with at least 50 accounts by end of the quarter  
+
+II.  Find alternative methods of access if companies do not agree  
+
 ### 3. Increase Customer/Client Base
-####      **Projects:**
->         i.   Gain brand recognition through marketing.
->                * Gain 250% more users by year 5 of launch
->                * Gain 50,000 new user traffic  on our platform by year 3
->                * Attend at least 5 startup or tech events to network with potential investors/companies
+**Projects:**
+
+I.   Gain brand recognition through marketing  
+         * Gain 250% more users by year 5 of launch  
+         * Gain 50,000 new user traffic  on our platform by year 3  
+         * Attend at least 5 startup or tech events to network with potential investors/companies  
 
 
 ## F. Slogan

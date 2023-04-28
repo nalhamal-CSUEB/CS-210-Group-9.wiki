@@ -7,8 +7,7 @@
 5. Accountability for actions and decisions.  
 6. Help society understand concept of technologies.  
 
-## B. Board
-Board members: 
+## B. Board 
 
 Fred D Anderson
  

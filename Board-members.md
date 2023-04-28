@@ -4,7 +4,7 @@ He is an American businessman most known for his work with Apple Incas managing 
 
 Jonathan Auerbach
 
-Executive Vice President, Chief Strategy, Growth, and Data Officer of PayPal is Jonathan Auerbach. Jonathan serves as the global strategy, partnerships, acquisitions, advanced analytics and data science, growth marketing, and corporate affairs team leader at PayPal.
+Executive Vice President, Chief Strategy, Growth, and Data Officer of PayPal. Jonathan serves as the global strategy, partnerships, acquisitions, advanced analytics and data science, growth marketing, and corporate affairs team leader at PayPal.
 
 Andrew Kortina
 
